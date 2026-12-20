@@ -1,0 +1,10 @@
+Mejor modelo: Random Forest
+
+              precision    recall  f1-score   support
+
+    Se queda       0.92      0.86      0.89       129
+    Renuncia       0.54      0.68      0.60        31
+
+    accuracy                           0.82       160
+   macro avg       0.73      0.77      0.74       160
+weighted avg       0.84      0.82      0.83       160

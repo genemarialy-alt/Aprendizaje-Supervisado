@@ -1,0 +1,637 @@
+{
+  "n_registros": 800,
+  "n_features": 10,
+  "features": [
+    "edad",
+    "años_en_empresa",
+    "salario_mensual",
+    "horas_extra_semana",
+    "satisfaccion_laboral",
+    "num_proyectos_año",
+    "distancia_casa_trabajo_km",
+    "ultima_evaluacion_desempeño",
+    "capacitaciones_recibidas",
+    "tiene_ascenso_ultimos_2_años"
+  ],
+  "eda": {
+    "estadisticas": [
+      {
+        "variable": "edad",
+        "count": 800.0,
+        "mean": 41.275,
+        "std": 11.217,
+        "min": 22.0,
+        "10%": 26.0,
+        "25%": 32.0,
+        "50%": 41.0,
+        "75%": 51.0,
+        "90%": 57.0,
+        "max": 60.0,
+        "rango": 38.0
+      },
+      {
+        "variable": "años_en_empresa",
+        "count": 800.0,
+        "mean": 12.764,
+        "std": 7.707,
+        "min": 0.0,
+        "10%": 0.0,
+        "25%": 5.0,
+        "50%": 15.0,
+        "75%": 20.0,
+        "90%": 20.0,
+        "max": 20.0,
+        "rango": 20.0
+      },
+      {
+        "variable": "salario_mensual",
+        "count": 800.0,
+        "mean": 1738.362,
+        "std": 582.437,
+        "min": 500.0,
+        "10%": 1000.0,
+        "25%": 1280.0,
+        "50%": 1745.0,
+        "75%": 2082.5,
+        "90%": 2551.0,
+        "max": 3330.0,
+        "rango": 2830.0
+      },
+      {
+        "variable": "horas_extra_semana",
+        "count": 800.0,
+        "mean": 5.859,
+        "std": 3.969,
+        "min": 0.0,
+        "10%": 2.0,
+        "25%": 3.0,
+        "50%": 5.0,
+        "75%": 8.0,
+        "90%": 11.0,
+        "max": 20.0,
+        "rango": 20.0
+      },
+      {
+        "variable": "satisfaccion_laboral",
+        "count": 800.0,
+        "mean": 3.409,
+        "std": 0.859,
+        "min": 1.0,
+        "10%": 2.0,
+        "25%": 3.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "90%": 4.0,
+        "max": 5.0,
+        "rango": 4.0
+      },
+      {
+        "variable": "num_proyectos_año",
+        "count": 800.0,
+        "mean": 4.338,
+        "std": 1.988,
+        "min": 1.0,
+        "10%": 2.0,
+        "25%": 3.0,
+        "50%": 4.0,
+        "75%": 6.0,
+        "90%": 7.0,
+        "max": 10.0,
+        "rango": 9.0
+      },
+      {
+        "variable": "distancia_casa_trabajo_km",
+        "count": 800.0,
+        "mean": 23.384,
+        "std": 12.796,
+        "min": 3.0,
+        "10%": 10.0,
+        "25%": 15.0,
+        "50%": 20.0,
+        "75%": 29.0,
+        "90%": 42.0,
+        "max": 80.0,
+        "rango": 77.0
+      },
+      {
+        "variable": "ultima_evaluacion_desempeño",
+        "count": 800.0,
+        "mean": 0.679,
+        "std": 0.15,
+        "min": 0.21,
+        "10%": 0.49,
+        "25%": 0.58,
+        "50%": 0.67,
+        "75%": 0.78,
+        "90%": 0.88,
+        "max": 1.0,
+        "rango": 0.79
+      },
+      {
+        "variable": "capacitaciones_recibidas",
+        "count": 800.0,
+        "mean": 1.724,
+        "std": 1.316,
+        "min": 0.0,
+        "10%": 0.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 2.0,
+        "90%": 4.0,
+        "max": 5.0,
+        "rango": 5.0
+      },
+      {
+        "variable": "tiene_ascenso_ultimos_2_años",
+        "count": 800.0,
+        "mean": 0.665,
+        "std": 0.472,
+        "min": 0.0,
+        "10%": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "90%": 1.0,
+        "max": 1.0,
+        "rango": 1.0
+      },
+      {
+        "variable": "renuncia",
+        "count": 800.0,
+        "mean": 0.191,
+        "std": 0.394,
+        "min": 0.0,
+        "10%": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "90%": 1.0,
+        "max": 1.0,
+        "rango": 1.0
+      }
+    ],
+    "correlaciones_objetivo": {
+      "satisfaccion_laboral": -0.4612,
+      "tiene_ascenso_ultimos_2_años": -0.4427,
+      "salario_mensual": -0.3154,
+      "años_en_empresa": -0.3103,
+      "edad": -0.2821,
+      "horas_extra_semana": 0.224,
+      "ultima_evaluacion_desempeño": -0.1987,
+      "capacitaciones_recibidas": -0.1758,
+      "distancia_casa_trabajo_km": 0.0858,
+      "num_proyectos_año": -0.0506
+    },
+    "top3_correlaciones": [
+      {
+        "variable": "satisfaccion_laboral",
+        "correlacion": -0.4612
+      },
+      {
+        "variable": "tiene_ascenso_ultimos_2_años",
+        "correlacion": -0.4427
+      },
+      {
+        "variable": "salario_mensual",
+        "correlacion": -0.3154
+      }
+    ],
+    "balance_clases": {
+      "se_queda": 647,
+      "renuncia": 153,
+      "porcentaje_renuncia": 19.1,
+      "ratio_desbalance": 4.23
+    },
+    "medias_por_clase": {
+      "0": {
+        "salario_mensual": 1827.65,
+        "satisfaccion_laboral": 3.6,
+        "horas_extra_semana": 5.43,
+        "ultima_evaluacion_desempeño": 0.69
+      },
+      "1": {
+        "salario_mensual": 1360.78,
+        "satisfaccion_laboral": 2.59,
+        "horas_extra_semana": 7.69,
+        "ultima_evaluacion_desempeño": 0.62
+      }
+    }
+  },
+  "modelado": {
+    "metricas": {
+      "Regresión Logística": {
+        "accuracy": 0.7688,
+        "precision": 0.4423,
+        "recall": 0.7419,
+        "f1": 0.5542,
+        "auc_roc": 0.8637
+      },
+      "Random Forest": {
+        "accuracy": 0.825,
+        "precision": 0.5385,
+        "recall": 0.6774,
+        "f1": 0.6,
+        "auc_roc": 0.8412
+      },
+      "Gradient Boosting": {
+        "accuracy": 0.8187,
+        "precision": 0.5357,
+        "recall": 0.4839,
+        "f1": 0.5085,
+        "auc_roc": 0.8027
+      }
+    },
+    "importancias": {
+      "Random Forest": {
+        "capacitaciones_recibidas": 0.0086,
+        "num_proyectos_año": 0.0128,
+        "distancia_casa_trabajo_km": 0.0226,
+        "horas_extra_semana": 0.0409,
+        "ultima_evaluacion_desempeño": 0.0526,
+        "años_en_empresa": 0.0616,
+        "edad": 0.0737,
+        "salario_mensual": 0.103,
+        "tiene_ascenso_ultimos_2_años": 0.2967,
+        "satisfaccion_laboral": 0.3274
+      },
+      "Gradient Boosting": {
+        "años_en_empresa": 0.0118,
+        "capacitaciones_recibidas": 0.0185,
+        "num_proyectos_año": 0.0421,
+        "edad": 0.0469,
+        "distancia_casa_trabajo_km": 0.0638,
+        "horas_extra_semana": 0.0726,
+        "ultima_evaluacion_desempeño": 0.0885,
+        "salario_mensual": 0.1074,
+        "tiene_ascenso_ultimos_2_años": 0.22,
+        "satisfaccion_laboral": 0.3285
+      }
+    },
+    "mejor_modelo": "Random Forest",
+    "tamano_train": 640,
+    "tamano_test": 160
+  },
+  "optimizacion": {
+    "cv": {
+      "modelo": "Random Forest",
+      "f1_por_fold": [
+        0.5938,
+        0.6275,
+        0.6071,
+        0.7119,
+        0.6182
+      ],
+      "media": 0.6317,
+      "std": 0.0416,
+      "k": 5
+    },
+    "rejilla": {
+      "clf__n_estimators": [
+        "200",
+        "400"
+      ],
+      "clf__max_depth": [
+        "3",
+        "5",
+        "7",
+        "None"
+      ],
+      "clf__min_samples_leaf": [
+        "1",
+        "3",
+        "5"
+      ],
+      "clf__max_features": [
+        "sqrt",
+        "None"
+      ]
+    },
+    "n_combinaciones": 48,
+    "mejores_parametros": {
+      "clf__max_depth": "5",
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": "3",
+      "clf__n_estimators": "400"
+    },
+    "mejor_f1_cv": 0.6556,
+    "metricas_optimizado": {
+      "accuracy": 0.8375,
+      "precision": 0.5714,
+      "recall": 0.6452,
+      "f1": 0.6061,
+      "auc_roc": 0.8447
+    },
+    "comparacion": [
+      {
+        "metrica": "accuracy",
+        "base": 0.825,
+        "optimizado": 0.8375,
+        "delta": 0.0125
+      },
+      {
+        "metrica": "precision",
+        "base": 0.5385,
+        "optimizado": 0.5714,
+        "delta": 0.0329
+      },
+      {
+        "metrica": "recall",
+        "base": 0.6774,
+        "optimizado": 0.6452,
+        "delta": -0.0322
+      },
+      {
+        "metrica": "f1",
+        "base": 0.6,
+        "optimizado": 0.6061,
+        "delta": 0.0061
+      },
+      {
+        "metrica": "auc_roc",
+        "base": 0.8412,
+        "optimizado": 0.8447,
+        "delta": 0.0035
+      }
+    ],
+    "top10": [
+      {
+        "param_clf__max_depth": 5,
+        "param_clf__max_features": "sqrt",
+        "param_clf__min_samples_leaf": 3,
+        "param_clf__n_estimators": 400,
+        "mean_test_score": 0.6556,
+        "std_test_score": 0.038,
+        "rank_test_score": 1
+      },
+      {
+        "param_clf__max_depth": 7,
+        "param_clf__max_features": "sqrt",
+        "param_clf__min_samples_leaf": 3,
+        "param_clf__n_estimators": 400,
+        "mean_test_score": 0.6549,
+        "std_test_score": 0.0502,
+        "rank_test_score": 2
+      },
+      {
+        "param_clf__max_depth": 7,
+        "param_clf__max_features": null,
+        "param_clf__min_samples_leaf": 5,
+        "param_clf__n_estimators": 400,
+        "mean_test_score": 0.6546,
+        "std_test_score": 0.0942,
+        "rank_test_score": 3
+      },
+      {
+        "param_clf__max_depth": 5,
+        "param_clf__max_features": null,
+        "param_clf__min_samples_leaf": 5,
+        "param_clf__n_estimators": 400,
+        "mean_test_score": 0.6539,
+        "std_test_score": 0.052,
+        "rank_test_score": 4
+      },
+      {
+        "param_clf__max_depth": 5,
+        "param_clf__max_features": "sqrt",
+        "param_clf__min_samples_leaf": 3,
+        "param_clf__n_estimators": 200,
+        "mean_test_score": 0.6529,
+        "std_test_score": 0.0379,
+        "rank_test_score": 5
+      },
+      {
+        "param_clf__max_depth": null,
+        "param_clf__max_features": "sqrt",
+        "param_clf__min_samples_leaf": 5,
+        "param_clf__n_estimators": 200,
+        "mean_test_score": 0.6525,
+        "std_test_score": 0.044,
+        "rank_test_score": 6
+      },
+      {
+        "param_clf__max_depth": 5,
+        "param_clf__max_features": null,
+        "param_clf__min_samples_leaf": 3,
+        "param_clf__n_estimators": 400,
+        "mean_test_score": 0.65,
+        "std_test_score": 0.0599,
+        "rank_test_score": 7
+      },
+      {
+        "param_clf__max_depth": null,
+        "param_clf__max_features": null,
+        "param_clf__min_samples_leaf": 5,
+        "param_clf__n_estimators": 400,
+        "mean_test_score": 0.6481,
+        "std_test_score": 0.0893,
+        "rank_test_score": 8
+      },
+      {
+        "param_clf__max_depth": 7,
+        "param_clf__max_features": "sqrt",
+        "param_clf__min_samples_leaf": 3,
+        "param_clf__n_estimators": 200,
+        "mean_test_score": 0.6475,
+        "std_test_score": 0.0432,
+        "rank_test_score": 9
+      },
+      {
+        "param_clf__max_depth": 7,
+        "param_clf__max_features": "sqrt",
+        "param_clf__min_samples_leaf": 5,
+        "param_clf__n_estimators": 200,
+        "mean_test_score": 0.647,
+        "std_test_score": 0.0382,
+        "rank_test_score": 10
+      }
+    ],
+    "impacto_hiperparametros": [
+      {
+        "hiperparametro": "min_samples_leaf",
+        "rango_f1": 0.0301,
+        "mejor_valor": "5",
+        "mejor_media": 0.6429
+      },
+      {
+        "hiperparametro": "max_depth",
+        "rango_f1": 0.0089,
+        "mejor_valor": "5",
+        "mejor_media": 0.6432
+      },
+      {
+        "hiperparametro": "n_estimators",
+        "rango_f1": 0.0003,
+        "mejor_valor": "200",
+        "mejor_media": 0.6325
+      },
+      {
+        "hiperparametro": "max_features",
+        "rango_f1": 0.0,
+        "mejor_valor": "sqrt",
+        "mejor_media": 0.6338
+      }
+    ],
+    "prob_optimizado": [
+      0.6357,
+      0.3138,
+      0.4182,
+      0.5766,
+      0.2164,
+      0.0829,
+      0.0225,
+      0.054,
+      0.1481,
+      0.6561,
+      0.3303,
+      0.0422,
+      0.3173,
+      0.7878,
+      0.1607,
+      0.2578,
+      0.0572,
+      0.2776,
+      0.7639,
+      0.8036,
+      0.1549,
+      0.15,
+      0.102,
+      0.0572,
+      0.1088,
+      0.9151,
+      0.1941,
+      0.4524,
+      0.0212,
+      0.0575,
+      0.1445,
+      0.0167,
+      0.0785,
+      0.0131,
+      0.8814,
+      0.1678,
+      0.0311,
+      0.8164,
+      0.6555,
+      0.0788,
+      0.103,
+      0.4001,
+      0.7285,
+      0.2426,
+      0.1829,
+      0.0155,
+      0.1902,
+      0.3882,
+      0.0484,
+      0.4733,
+      0.3278,
+      0.0329,
+      0.6962,
+      0.0485,
+      0.2268,
+      0.0348,
+      0.133,
+      0.0863,
+      0.8112,
+      0.2233,
+      0.1758,
+      0.0324,
+      0.0294,
+      0.0141,
+      0.3496,
+      0.472,
+      0.6585,
+      0.1151,
+      0.0184,
+      0.6846,
+      0.0418,
+      0.1516,
+      0.0099,
+      0.2214,
+      0.2586,
+      0.0466,
+      0.3082,
+      0.0346,
+      0.5352,
+      0.016,
+      0.1059,
+      0.7186,
+      0.4681,
+      0.8163,
+      0.0312,
+      0.2221,
+      0.1165,
+      0.7356,
+      0.2184,
+      0.0171,
+      0.1031,
+      0.1469,
+      0.1728,
+      0.4494,
+      0.3066,
+      0.9388,
+      0.0148,
+      0.0743,
+      0.0871,
+      0.2996,
+      0.0973,
+      0.0463,
+      0.3696,
+      0.3379,
+      0.318,
+      0.0461,
+      0.4131,
+      0.0267,
+      0.0577,
+      0.3052,
+      0.5423,
+      0.5403,
+      0.2602,
+      0.2016,
+      0.2605,
+      0.0633,
+      0.2898,
+      0.1553,
+      0.0391,
+      0.7933,
+      0.0609,
+      0.1461,
+      0.3339,
+      0.1259,
+      0.2827,
+      0.8228,
+      0.0288,
+      0.6978,
+      0.3642,
+      0.1033,
+      0.8051,
+      0.2083,
+      0.9077,
+      0.1086,
+      0.013,
+      0.3991,
+      0.0633,
+      0.1299,
+      0.5867,
+      0.2005,
+      0.6576,
+      0.3541,
+      0.8146,
+      0.9185,
+      0.2292,
+      0.1173,
+      0.8607,
+      0.3669,
+      0.3606,
+      0.099,
+      0.2392,
+      0.3488,
+      0.7259,
+      0.5055,
+      0.0295,
+      0.8074,
+      0.3978,
+      0.3145,
+      0.2689,
+      0.1588
+    ]
+  }
+}
